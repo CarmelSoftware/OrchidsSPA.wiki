@@ -19,7 +19,7 @@ built on an .Net MVC WebApiController
 
 4) All style design is based on the Twitter Bootstrap
 
-![AngularJS SPA](http://carmelwebapi.somee.com/IMAGES/HTTP%20DELETE.PNG)
+![SPA with CRUD Functionality](http://s2.subirimagenes.com/imagen/9315950spa.png)
 
 This Single Page App (SPA) features:
 
