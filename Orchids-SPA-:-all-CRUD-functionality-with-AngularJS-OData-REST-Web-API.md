@@ -61,7 +61,7 @@ Some snapshots:
 SPA Delete View:
 
 ![SPA Delete View](http://carmelwebapi.somee.com/IMAGES/HTTP%20DELETE%20VIEW.PNG)
-![SPA Delete View](http://www.subirimagenes.com/imagen-httpdeleteview-9314905.html)
+![SPA Delete View](http://www.subirimagenes.com/imagen/9314905httpdeleteview.png)
 
 SPA Edit View:
 
