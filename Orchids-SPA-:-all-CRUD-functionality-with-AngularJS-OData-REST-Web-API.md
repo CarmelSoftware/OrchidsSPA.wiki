@@ -57,19 +57,21 @@ At this other article I explain more in-depth this SPA application:
 Some snapshots:
 
 ![SPA 1](http://carmelwebapi.somee.com/IMAGES/HTTP%20DELETE%201.PNG)
+![SPA with CRUD Functionality](http://s2.subirimagenes.com/imagen/9315950spa.png)
 
 SPA Delete View:
 
 ![SPA Delete View](http://carmelwebapi.somee.com/IMAGES/HTTP%20DELETE%20VIEW.PNG)
-![SPA Delete View](http://www.subirimagenes.com/imagen/9314905httpdeleteview.png)
+![SPA Delete View](http://s2.subirimagenes.com/imagen/9315951httpdeleteview.png)
 
 SPA Edit View:
 
 ![SPA Edit View](http://carmelwebapi.somee.com/IMAGES/HTTP%20PATCH%20EDIT.PNG)
 ![SPA Edit View](http://s2.subirimagenes.com/imagen/9315928http-patch-edit.png)
+![SPA HTTP PATCH](http://s2.subirimagenes.com/imagen/9315940httppatch.png)
 
 SPA Create View:
 
 ![Create View](http://carmelwebapi.somee.com/IMAGES/HTTP%20POST%20ADD.PNG)
-
-
+![Adding a New Item](http://s2.subirimagenes.com/imagen/9315944httppost.png)
+![HTTP POST](http://s2.subirimagenes.com/imagen/9315948httppostadd.png)
