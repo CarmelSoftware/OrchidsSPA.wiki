@@ -66,10 +66,10 @@ SPA Delete View:
 SPA Edit View:
 
 ![SPA Edit View](http://carmelwebapi.somee.com/IMAGES/HTTP%20PATCH%20EDIT.PNG)
-![SPA Edit View](http://s2.subirimagenes.com/imagen/previo/thump_9315928http-patch-edit.png)
+![SPA Edit View](http://s2.subirimagenes.com/imagen/9315928http-patch-edit.png)
+
 SPA Create View:
 
 ![Create View](http://carmelwebapi.somee.com/IMAGES/HTTP%20POST%20ADD.PNG)
-
 
 
